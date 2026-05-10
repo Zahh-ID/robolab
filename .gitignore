@@ -6,3 +6,6 @@ Satelite-OpenGL/
 *.a
 gen_manual.py
 ManualBook_RoboticsLabOpenGL.docx
+# Large model files (>100MB, use Git LFS or download separately)
+res/models/turtlebot3/turtlebot3_burger.gltf
+res/models/hros1_orion/scene.bin
