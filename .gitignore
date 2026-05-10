@@ -1,0 +1,8 @@
+build/
+Satelite-OpenGL/
+*.zip
+*.STEP
+*.o
+*.a
+gen_manual.py
+ManualBook_RoboticsLabOpenGL.docx
