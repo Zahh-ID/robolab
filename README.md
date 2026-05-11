@@ -99,4 +99,4 @@ RoboticsLab-OpenGL/
 | Course | Grafika Komputer (Computer Graphics) |
 | Semester | 4 — 2025/2026 |
 | University | Universitas Negeri Malang |
-| Author | Syahrul Zahid |
+| Author | 0xZahh |
